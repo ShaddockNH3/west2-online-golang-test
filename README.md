@@ -56,6 +56,19 @@
 - lab3 过程笔记：[raft-aar](./lab3/raft-aar.md)
 - lab3 测试记录：[lab3 测试记录](./lab3/test.md)
 
+### lab4：kvraft
+
+写完 lab3 就可以开始做 lab4 了，我中间隔了 10 天，有点懵逼，不过整理了一下思路就好了。
+
+这 10 天主要是休息，以及简单看了看 GFS、ZooKeeper 和 Spanner（真的只是很简单的看，看完就忘了那种）
+
+还是建议一写完 lab3 就紧接着写 lab4。
+
+- lab4 实验要求翻译：[lab4 实验要求翻译](./lab4/kvraft.md)
+- lab4 实验要求分析：[lab4 实验要求分析](./lab4/kvraft-exp.md)
+- lab4 过程笔记：[kvraft-aar](./lab4/kvraft-aar.md)
+- lab4 测试记录：[lab4 测试记录](./lab4/test.md)
+
 ### 论文阅读
 
 > 感觉主要是这几篇论文需要重点阅读，最重要的是 MapReduce 和 Raft，其他的几篇论文可以作为辅助理解的材料，没放在这里的论文就没去看了。
